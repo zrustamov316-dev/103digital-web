@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ro'yxatdan o'tish — 103 Digital</title>
+<meta name="description" content="103 Digital Telegram botida bir necha soniyada ro'yxatdan o'ting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="logo" href="index.html" aria-label="103 Digital"><span class="cross"><svg viewBox="0 0 24 24"><path fill="#fff" d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><span><b>103</b> Digital</span></a>
+    <div class="links"><a href="index.html#imkoniyatlar">Imkoniyatlar</a><a href="index.html#jarayon">Qanday ishlaydi</a><a href="index.html#vazirlik">Vazirlik uchun</a></div>
+    <a class="btn ghost sm" href="index.html">Bosh sahifa</a>
+  </nav></div>
+</header>
+
+<main>
+<section class="reg">
+  <div class="wrap">
+    <div>
+      <h1>Botda ro'yxatdan o'ting</h1>
+      <p class="lead">Ro'yxatdan o'tish Telegram botida o'tadi: forma to'ldirish yo'q, parol yo'q. Bor-yo'g'i uch savolga javob bering.</p>
+      <ol class="regsteps">
+        <li><b>Botni oching</b><span>Pastdagi tugma sizni 103 Digital botiga olib boradi.</span></li>
+        <li><b>Savollarga javob bering</b><span>Ism, telefon raqam va hudud.</span></li>
+        <li><b>Tayyor</b><span>Profilingiz saqlanadi, chaqiruvda ma'lumotlaringiz avtomatik yuboriladi.</span></li>
+      </ol>
+      <div class="cta">
+        <a class="btn red" id="botlink" href="#" target="_blank" rel="noopener">Telegramda ochish</a>
+        <button class="btn ghost" id="copybtn" type="button">Havolani nusxalash</button>
+      </div>
+      <p class="note" id="botnote"></p>
+    </div>
+
+    <div class="phone" aria-label="Bot bilan suhbat namunasi">
+      <div class="phone-top"><span class="cross"><svg viewBox="0 0 24 24"><path fill="#fff" d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div><strong>103 Digital</strong><small>bot</small></div></div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+      <button class="btn ghost sm replay" id="replay" type="button">Qayta ko'rish</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span><b style="color:var(--red)">103</b> Digital</span><span>O'zbekiston Respublikasi Sog'liqni saqlash vazirligi uchun</span></div></footer>
+<script src="js/register.js" defer></script>
+</body>
+</html>
